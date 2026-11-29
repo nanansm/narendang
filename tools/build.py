@@ -66,6 +66,7 @@ DESC='Reservasi, Nasi Box, dan Prasmanan Narendang lewat WhatsApp. Dua outlet di
 css=open('tools/style.css').read()
 css=re.sub(r'/\*.*?\*/','',css,flags=re.S);css=re.sub(r'\s+',' ',css);css=re.sub(r'\s*([{}:;,>])\s*',r'\1',css).replace(';}','}')
 
+PIXEL='<!-- Meta Pixel Code -->\n<script>\n!function(f,b,e,v,n,t,s)\n{if(f.fbq)return;n=f.fbq=function(){n.callMethod?\nn.callMethod.apply(n,arguments):n.queue.push(arguments)};\nif(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version=\'2.0\';\nn.queue=[];t=b.createElement(e);t.async=!0;\nt.src=v;s=b.getElementsByTagName(e)[0];\ns.parentNode.insertBefore(t,s)}(window, document,\'script\',\n\'https://connect.facebook.net/en_US/fbevents.js\');\nfbq(\'init\', \'2291564325025854\');\nfbq(\'track\', \'PageView\');\n</script>\n<noscript><img height="1" width="1" style="display:none"\nsrc="https://www.facebook.com/tr?id=2291564325025854&ev=PageView&noscript=1"\n/></noscript>\n<!-- End Meta Pixel Code -->\n'
 page=f'''<!doctype html>
 <html lang="id">
 <head>
@@ -84,7 +85,7 @@ page=f'''<!doctype html>
 <link rel="preload" href="/fonts/barlow-condensed-600.woff2" as="font" type="font/woff2" crossorigin>
 <style>{css}</style>
 <script type="application/ld+json">{json.dumps(ld,ensure_ascii=False,separators=(',',':'))}</script>
-</head>
+{PIXEL}</head>
 <body>
 <div class="pita" aria-hidden="true"></div>
 <main class="kol">
