@@ -107,16 +107,16 @@ page=f'''<!doctype html>
 <h2 id="o1"><span class="jl">Jl.</span>Kalimantan</h2>
 <p class="janji">Sudah&nbsp;terbukti nendang&nbsp;rasanya.</p>
 <p class="bukti"><b>4,8</b><span>1.312 ulasan Google</span></p>
+<a class="tb tb-isi tb-menu" href="{html.escape(L['menu_kal'])}" target="_blank" rel="noopener">Lihat menu</a>
 {tombol(L['maps_kal'],'Rute','pin','tb-isi')}
-<a class="menu-ln" href="{L['menu_kal']}" target="_blank" rel="noopener">Lihat menu</a>
 </section>
 <section class="kartu kalio" aria-labelledby="o2">
 <div class="atas"><p class="nomor">Outlet 02</p>{LG_CIS}</div>
 <h2 id="o2"><span class="jl">Jl.</span>Cisangkuy&nbsp;58</h2>
 <p class="janji">Paling&nbsp;cocok buat&nbsp;rombongan dan&nbsp;keluarga.</p>
 <p class="bukti"><b>178</b><span>kursi dan 2 ruang VIP</span></p>
+<a class="tb tb-isi tb-menu" href="{html.escape(L['menu_cis'])}" target="_blank" rel="noopener">Lihat menu</a>
 {tombol(L['maps_cis'],'Rute','pin','tb-isi')}
-<a class="menu-ln" href="{L['menu_cis']}" target="_blank" rel="noopener">Lihat menu</a>
 </section>
 </div>
 

@@ -99,7 +99,9 @@ a:focus-visible{outline:2px solid var(--kunyit);outline-offset:3px}
 .kalio .bukti b{color:var(--kunyit)}
 .bukti span{font:600 12px/1.25 "Barlow Condensed",sans-serif;letter-spacing:.1em;text-transform:uppercase;text-wrap:balance}
 .kartu .tb{margin-top:auto}
-.menu-ln{align-self:center;margin-top:10px;font:600 12px/1 "Barlow Condensed",sans-serif;letter-spacing:.14em;text-transform:uppercase;text-decoration:underline;text-underline-offset:4px;opacity:.8}
+/* Lihat menu: gaya sama dengan Rute, tanpa ikon, teks kecil, di atas Rute */
+.tb-menu{font-size:12px}
+.kartu .tb-menu+.tb{margin-top:8px}
 .jl{display:block;font:600 12px/1 "Barlow Condensed",sans-serif;letter-spacing:.14em;text-transform:uppercase;margin-bottom:3px;opacity:.75}
 /* tombol kartu: balok bertepi tebal (bayangan keras tanpa blur), turun saat ditekan */
 .kartu .tb-isi{--tepi:var(--merah);box-shadow:0 5px 0 var(--tepi);margin-bottom:5px;-webkit-tap-highlight-color:transparent;transition:transform 110ms cubic-bezier(.23,1,.32,1),box-shadow 110ms cubic-bezier(.23,1,.32,1),filter 150ms ease}
