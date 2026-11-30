@@ -18,7 +18,7 @@ L=dict(
  shopee='https://shopee.co.id/universal-link/now-food/shop/21195163?deep_and_deferred=1&shareChannel=copy_link',
  maps_kal='https://goo.gl/maps/2MAngdNgNLFF7DMJ8',
  maps_cis='https://maps.app.goo.gl/2pqmeNbjDpwAFavY8',
- menu_kal='#',menu_cis='#')
+ menu_kal='https://drive.google.com/drive/folders/1clf4hTvFtB06s_J5_x5idsYHVV-AhGjZ?usp=share_link',menu_cis='https://drive.google.com/drive/folders/1clf4hTvFtB06s_J5_x5idsYHVV-AhGjZ?usp=share_link')
 T=json.load(open('tools/logo-trace.json'))
 def logo(k,cls,label):
     t=T[k];return f'<svg class="{cls}" viewBox="0 0 {t["w"]} {t["h"]}" role="img" aria-label="{label}"><g transform="{t["g"]}"><path d="{t["d"]}"/></g></svg>'
@@ -108,7 +108,7 @@ page=f'''<!doctype html>
 <p class="janji">Sudah&nbsp;terbukti nendang&nbsp;rasanya.</p>
 <p class="bukti"><b>4,8</b><span>1.312 ulasan Google</span></p>
 {tombol(L['maps_kal'],'Rute','pin','tb-isi')}
-<a class="menu-ln" href="{L['menu_kal']}">Lihat menu</a>
+<a class="menu-ln" href="{L['menu_kal']}" target="_blank" rel="noopener">Lihat menu</a>
 </section>
 <section class="kartu kalio" aria-labelledby="o2">
 <div class="atas"><p class="nomor">Outlet 02</p>{LG_CIS}</div>
@@ -116,7 +116,7 @@ page=f'''<!doctype html>
 <p class="janji">Paling&nbsp;cocok buat&nbsp;rombongan dan&nbsp;keluarga.</p>
 <p class="bukti"><b>178</b><span>kursi dan 2 ruang VIP</span></p>
 {tombol(L['maps_cis'],'Rute','pin','tb-isi')}
-<a class="menu-ln" href="{L['menu_cis']}">Lihat menu</a>
+<a class="menu-ln" href="{L['menu_cis']}" target="_blank" rel="noopener">Lihat menu</a>
 </section>
 </div>
 
