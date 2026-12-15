@@ -38,7 +38,7 @@ a{color:inherit;text-decoration:none}
 .bunga{width:11px;height:11px;fill:var(--merah-teks)}
 
 /* kartu arsip bernomor */
-.outlet{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:stretch}
+.outlet{display:grid;grid-template-columns:1fr;gap:16px}
 .kartu{position:relative;display:flex;flex-direction:column;padding:16px 13px 14px;box-shadow:0 1px 0 rgba(46,23,18,.08),0 14px 22px -16px rgba(46,23,18,.6)}
 .kartu.krem{background:var(--santan);transform:rotate(-.6deg);border:1px solid rgba(46,23,18,.12)}
 .kartu.kalio{background:var(--kalio) url(/assets/songket-kalio.svg) 0 0/120px 120px;color:var(--santan);transform:rotate(.6deg)}
@@ -124,3 +124,20 @@ a:focus-visible{outline:2px solid var(--kunyit);outline-offset:3px}
 .gonjong-ikon{width:30px;height:auto;fill:var(--merah)}
 .lg-kal{width:46px;height:auto;fill:var(--merah);flex:none}
 .lg-cis{width:52px;height:auto;flex:none}
+
+/* relayout Des 2026: Cisangkuy 58 dominan di atas, Kalimantan satu baris ringkas */
+.outlet{margin-bottom:28px}
+.kartu.utama{padding:20px 18px 18px;transform:rotate(-.4deg)}
+.utama h2{font-size:34px}
+.utama .janji{font-size:18px}
+.fakta{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.utama .bukti b{font-size:40px}
+.kartu .tb-besar{min-height:58px;font-size:17px;margin-top:4px}
+.kartu.utama .tb-menu{margin-top:14px;min-height:46px;font-size:13px}
+.kartu.kedua{display:flex;flex-direction:row;align-items:center;justify-content:space-between;gap:12px;padding:14px 16px;transform:none;box-shadow:none;border:1px solid rgba(46,23,18,.22)}
+.kd-teks .nomor{padding:0;margin-bottom:4px}
+.kedua h2{font-size:19px}
+.kd-bukti{font:600 12px/1.2 "Barlow Condensed",sans-serif;letter-spacing:.1em;text-transform:uppercase;margin-top:4px;opacity:.8}
+.kd-aksi{display:flex;flex-direction:column;gap:8px;flex:none}
+.kartu .tb-kecil{min-height:44px;min-width:84px;padding:0 14px;font-size:13px;margin:0}
+.kalio .jl{opacity:1;color:var(--kunyit)}

@@ -18,6 +18,9 @@ L=dict(
  shopee='https://shopee.co.id/universal-link/now-food/shop/21195163?deep_and_deferred=1&shareChannel=copy_link',
  maps_kal='https://goo.gl/maps/2MAngdNgNLFF7DMJ8',
  maps_cis='https://maps.app.goo.gl/2pqmeNbjDpwAFavY8',
+ # ponytail: Rute pakai koordinat supaya Maps tidak memilih listing 'Narendang' (Kalimantan); ganti ke listing bila nama GBP sudah beda
+ rute_kal='https://www.google.com/maps/dir/?api=1&destination=-6.913934,107.6151509',
+ rute_cis='https://www.google.com/maps/dir/?api=1&destination=-6.9024267,107.6217764',
  menu_kal='https://drive.google.com/drive/folders/1clf4hTvFtB06s_J5_x5idsYHVV-AhGjZ?usp=share_link',menu_cis='https://drive.google.com/drive/folders/1clf4hTvFtB06s_J5_x5idsYHVV-AhGjZ?usp=share_link')
 T=json.load(open('tools/logo-trace.json'))
 def logo(k,cls,label):
@@ -62,7 +65,7 @@ ld={"@context":"https://schema.org","@graph":[
   "geo":{"@type":"GeoCoordinates","latitude":-6.9024267,"longitude":107.6217764},"hasMap":L['maps_cis'],"acceptsReservations":True,"image":SITE+"assets/og.jpg"}]}
 
 TITLE='Narendang — Rumah Makan Padang di Bandung · Jl. Kalimantan & Cisangkuy 58'
-DESC='Reservasi, Nasi Box, dan Prasmanan Narendang lewat WhatsApp. Dua outlet di Bandung: Jl. Kalimantan dan Jl. Cisangkuy 58. Nendang Rasanya!'
+DESC='Reservasi, Nasi Box, dan Prasmanan Narendang lewat WhatsApp. Dua outlet di Bandung: Jl. Cisangkuy 58 dan Jl. Kalimantan. Nendang Rasanya!'
 css=open('tools/style.css').read()
 css=re.sub(r'/\*.*?\*/','',css,flags=re.S);css=re.sub(r'\s+',' ',css);css=re.sub(r'\s*([{}:;,>])\s*',r'\1',css).replace(';}','}')
 
@@ -96,29 +99,30 @@ page=f'''<!doctype html>
 <p class="garis-lb">Rumah Makan Padang · Bandung</p>
 </header>
 
+{lb('Dua outlet')}
+<div class="outlet">
+<section class="kartu kalio utama" aria-labelledby="o2">
+<div class="atas"><p class="nomor">Outlet baru · Narendang 58</p>{LG_CIS}</div>
+<h2 id="o2"><span class="jl">Jl.</span>Cisangkuy&nbsp;58</h2>
+<p class="janji">Paling&nbsp;cocok buat&nbsp;rombongan dan&nbsp;keluarga.</p>
+<div class="fakta"><p class="bukti"><b>178</b><span>kursi dan 2 ruang VIP</span></p><p class="bukti"><b>4,9</b><span>rating Google</span></p></div>
+{tombol(L['rute_cis'],'Rute ke Cisangkuy 58','pin','tb-isi tb-besar')}
+<a class="tb tb-garis tb-menu" href="{html.escape(L['menu_cis'])}" target="_blank" rel="noopener">Lihat menu</a>
+</section>
+<section class="kartu krem kedua" aria-labelledby="o1">
+<div class="kd-teks"><p class="nomor">Outlet pertama</p>
+<h2 id="o1">Jl. Kalimantan</h2>
+<p class="kd-bukti">4,8 rating Google</p></div>
+<div class="kd-aksi"><a class="tb tb-garis tb-kecil" href="{html.escape(L['rute_kal'])}" target="_blank" rel="noopener">Rute</a>
+<a class="tb tb-garis tb-kecil" href="{html.escape(L['menu_kal'])}" target="_blank" rel="noopener">Menu</a></div>
+</section>
+</div>
+
 <a class="cta" href="{html.escape(WA_URL)}" target="_blank" rel="noopener">
 <span class="cta-isi"><b>Reservasi</b><small>Nasi Box · Prasmanan · WhatsApp</small></span>{ik('wa','ik cta-ik')}
 </a>
 
-{lb('Dua outlet')}
-<div class="outlet">
-<section class="kartu krem" aria-labelledby="o1">
-<div class="atas"><p class="nomor">Outlet 01</p>{LG_KAL}</div>
-<h2 id="o1"><span class="jl">Jl.</span>Kalimantan</h2>
-<p class="janji">Sudah&nbsp;terbukti nendang&nbsp;rasanya.</p>
-<p class="bukti"><b>4,8</b><span>1.312 ulasan Google</span></p>
-<a class="tb tb-isi tb-menu" href="{html.escape(L['menu_kal'])}" target="_blank" rel="noopener">Lihat menu</a>
-{tombol(L['maps_kal'],'Rute','pin','tb-isi')}
-</section>
-<section class="kartu kalio" aria-labelledby="o2">
-<div class="atas"><p class="nomor">Outlet 02</p>{LG_CIS}</div>
-<h2 id="o2"><span class="jl">Jl.</span>Cisangkuy&nbsp;58</h2>
-<p class="janji">Paling&nbsp;cocok buat&nbsp;rombongan dan&nbsp;keluarga.</p>
-<p class="bukti"><b>178</b><span>kursi dan 2 ruang VIP</span></p>
-<a class="tb tb-isi tb-menu" href="{html.escape(L['menu_cis'])}" target="_blank" rel="noopener">Lihat menu</a>
-{tombol(L['maps_cis'],'Rute','pin','tb-isi')}
-</section>
-</div>
+
 
 
 {lb('Pesan antar &amp; katering')}
