@@ -141,3 +141,15 @@ a:focus-visible{outline:2px solid var(--kunyit);outline-offset:3px}
 .kd-aksi{display:flex;flex-direction:column;gap:8px;flex:none}
 .kartu .tb-kecil{min-height:44px;min-width:84px;padding:0 14px;font-size:13px;margin:0}
 .kalio .jl{opacity:1;color:var(--kunyit)}
+
+/* konteks dua outlet: tiap outlet menyebut cocok buat apa */
+.antar{font:400 16px/1.45 Barlow,sans-serif;margin:-4px 0 16px;text-wrap:balance}
+.rt{font:600 12px/1 "Barlow Condensed",sans-serif;letter-spacing:.1em;text-transform:uppercase;margin-top:8px}
+.cocok{list-style:none;margin:14px 0 16px;border-top:1px solid rgba(243,233,218,.28)}
+.cocok li{display:flex;justify-content:space-between;align-items:baseline;gap:14px;padding:9px 0;border-bottom:1px solid rgba(243,233,218,.28);font:500 15px/1.3 Barlow,sans-serif}
+.cocok b{font:600 14px/1.25 "Barlow Condensed",sans-serif;letter-spacing:.06em;text-transform:uppercase;color:var(--kunyit);text-align:right;flex:none}
+.kd-janji{font:700 16px/1.25 Philosopher,Georgia,serif;margin-top:6px;text-wrap:balance}
+.kartu.tegak{flex-direction:column;align-items:stretch;gap:14px;padding:18px}
+.tegak h2{font-size:24px}
+.tegak .kd-aksi{flex-direction:row}
+.tegak .kd-aksi a{flex:1}

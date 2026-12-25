@@ -100,18 +100,21 @@ page=f'''<!doctype html>
 </header>
 
 {lb('Dua outlet')}
+<p class="antar">Narendang ada di dua tempat di Bandung. Pilih yang paling pas buat kamu.</p>
 <div class="outlet">
 <section class="kartu kalio utama" aria-labelledby="o2">
 <div class="atas"><p class="nomor">Outlet baru · Narendang 58</p>{LG_CIS}</div>
 <h2 id="o2"><span class="jl">Jl.</span>Cisangkuy&nbsp;58</h2>
 <p class="janji">Paling&nbsp;cocok buat&nbsp;rombongan dan&nbsp;keluarga.</p>
-<div class="fakta"><p class="bukti"><b>178</b><span>kursi dan 2 ruang VIP</span></p><p class="bukti"><b>4,9</b><span>rating Google</span></p></div>
+<p class="rt">4,9 rating Google</p>
+<ul class="cocok"><li>Makan sekeluarga atau sekantor<b>178 kursi</b></li><li>Acara yang butuh ruang sendiri<b>2 ruang VIP</b></li><li>Rendang All You Can Eat, 79&nbsp;ribu<b>Jumat 13.00–15.00</b></li></ul>
 {tombol(L['rute_cis'],'Rute ke Cisangkuy 58','pin','tb-isi tb-besar')}
 <a class="tb tb-garis tb-menu" href="{html.escape(L['menu_cis'])}" target="_blank" rel="noopener">Lihat menu</a>
 </section>
-<section class="kartu krem kedua" aria-labelledby="o1">
+<section class="kartu krem kedua tegak" aria-labelledby="o1">
 <div class="kd-teks"><p class="nomor">Outlet pertama</p>
 <h2 id="o1">Jl. Kalimantan</h2>
+<p class="kd-janji">Paling cocok buat makan siang sendiri atau&nbsp;berdua.</p>
 <p class="kd-bukti">4,8 rating Google</p></div>
 <div class="kd-aksi"><a class="tb tb-garis tb-kecil" href="{html.escape(L['rute_kal'])}" target="_blank" rel="noopener">Rute</a>
 <a class="tb tb-garis tb-kecil" href="{html.escape(L['menu_kal'])}" target="_blank" rel="noopener">Menu</a></div>
